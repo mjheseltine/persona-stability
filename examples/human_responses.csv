@@ -1,0 +1,13 @@
+persona_id,question_id,human_response
+p01,q1,4
+p01,q2,A
+p01,q3,5
+p02,q1,2
+p02,q2,C
+p02,q3,4
+p03,q1,3
+p03,q2,B
+p03,q3,5
+p04,q1,3
+p04,q2,C
+p04,q3,4

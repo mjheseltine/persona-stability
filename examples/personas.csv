@@ -1,0 +1,5 @@
+persona_id,Age,Education,Community,Transport
+p01,25-34,University,Urban,Public transport
+p02,55-64,Secondary,Rural,Car
+p03,35-44,University,Suburban,Bicycle
+p04,45-54,Secondary,Urban,Car

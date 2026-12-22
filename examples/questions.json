@@ -1,0 +1,5 @@
+[
+  {"question_id":"q1","question":"How satisfied are you with local public transport?","options":{"1":"Very dissatisfied","2":"Somewhat dissatisfied","3":"Neither satisfied nor dissatisfied","4":"Somewhat satisfied","5":"Very satisfied"},"ordinal":true},
+  {"question_id":"q2","question":"Which local service should receive more funding?","options":{"A":"Libraries","B":"Parks","C":"Roads"},"ordinal":false},
+  {"question_id":"q3","question":"How important is access to public green spaces?","options":{"1":"Not important","2":"Slightly important","3":"Moderately important","4":"Very important","5":"Extremely important"},"ordinal":true}
+]

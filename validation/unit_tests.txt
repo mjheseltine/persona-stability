@@ -1,0 +1,17 @@
+test_invalid_level (test_core.DesignTests.test_invalid_level) ... ok
+test_paper_design (test_core.DesignTests.test_paper_design) ... ok
+test_parse (test_core.DesignTests.test_parse) ... ok
+test_prompt (test_core.DesignTests.test_prompt) ... ok
+test_small_design_caps (test_core.DesignTests.test_small_design_caps) ... ok
+test_batch_roundtrip (test_core.ExperimentTests.test_batch_roundtrip) ... ok
+test_eligible_only (test_core.ExperimentTests.test_eligible_only) ... ok
+test_resume_and_fingerprint (test_core.ExperimentTests.test_resume_and_fingerprint) ... ok
+test_retry_only_api_errors (test_core.ExperimentTests.test_retry_only_api_errors) ... ok
+test_known_transitions_and_ordinal (test_core.MetricTests.test_known_transitions_and_ordinal) ... ok
+test_macro_vs_pooled (test_core.MetricTests.test_macro_vs_pooled) ... ok
+test_missing_invalid_and_no_humans (test_core.MetricTests.test_missing_invalid_and_no_humans) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.085s
+
+OK

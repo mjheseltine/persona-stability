@@ -1,0 +1,58 @@
+[
+  {
+    "model": "haiku55",
+    "recorded": 364195,
+    "checks": 586,
+    "max_abs_difference": 6.114900252818245e-17,
+    "passed": true
+  },
+  {
+    "model": "llama32_1b",
+    "recorded": 364195,
+    "checks": 586,
+    "max_abs_difference": 4.5102810375396984e-17,
+    "passed": true
+  },
+  {
+    "model": "ministral",
+    "recorded": 364195,
+    "checks": 586,
+    "max_abs_difference": 4.85722573273506e-17,
+    "passed": true
+  },
+  {
+    "model": "phi4",
+    "recorded": 364195,
+    "checks": 586,
+    "max_abs_difference": 5.551115123125783e-17,
+    "passed": true
+  },
+  {
+    "model": "qwen",
+    "recorded": 364195,
+    "checks": 586,
+    "max_abs_difference": 4.683753385137379e-17,
+    "passed": true
+  },
+  {
+    "model": "qwen35_08b",
+    "recorded": 364195,
+    "checks": 586,
+    "max_abs_difference": 5.551115123125783e-17,
+    "passed": true
+  },
+  {
+    "model": "qwen35_2b",
+    "recorded": 364195,
+    "checks": 586,
+    "max_abs_difference": 5.377642775528102e-17,
+    "passed": true
+  },
+  {
+    "model": "qwen35_4b",
+    "recorded": 364195,
+    "checks": 586,
+    "max_abs_difference": 5.551115123125783e-17,
+    "passed": true
+  }
+]

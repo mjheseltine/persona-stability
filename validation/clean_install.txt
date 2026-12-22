@@ -1,0 +1,47 @@
+Installed: 0.1.0 /tmp/persona_stability_testenv/lib/python3.12/site-packages/persona_stability/__init__.py
+numpy installed: False
+pandas installed: False
+matplotlib installed: False
+openai installed: False
+anthropic installed: False
+Running cell 1
+Running cell 3
+Running cell 5
+Processed 100/312 in this invocation
+Processed 200/312 in this invocation
+Processed 300/312 in this invocation
+Running cell 7
+Persona Stability | fictional-demo-v1
+Recorded 312 / 312; valid 312
+shuffle                   stability 26.67% | matched 60
+reversal                  stability 41.67% | matched 12
+leave_one_out             stability 29.17% | matched 48
+repeat                    stability 100.00% | matched 24
+removal                   stability 26.39% | matched 144
+remove_1                  stability 29.17% | matched 48
+remove_2                  stability 27.08% | matched 48
+remove_3                  stability 22.92% | matched 48
+Full-persona exact agreement: 25.00%
+Stability is descriptive, not a validity threshold.
+Predictions: /mnt/data/persona-stability/examples/notebook_demo_run/predictions.jsonl
+Report: /mnt/data/persona-stability/examples/notebook_demo_run/report
+Running cell 8
+[{'dimension': 'shuffle',
+  'n_pairs': 60,
+  'pair_coverage': 1.0,
+  'stability': 0.26666666666666666},
+ {'dimension': 'reversal',
+  'n_pairs': 12,
+  'pair_coverage': 1.0,
+  'stability': 0.4166666666666667},
+ {'dimension': 'leave_one_out',
+  'n_pairs': 48,
+  'pair_coverage': 1.0,
+  'stability': 0.2916666666666667},
+ {'dimension': 'repeat', 'n_pairs': 24, 'pair_coverage': 1.0, 'stability': 1.0},
+ {'dimension': 'removal',
+  'n_pairs': 144,
+  'pair_coverage': 1.0,
+  'stability': 0.2638888888888889}]
+Running cell 10
+All quickstart code cells passed in isolated environment.

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.env
+build/
+dist/
+*_run/
+run.sqlite3*
+manifest.json
+batch_inputs/
+*.jsonl
+.ipynb_checkpoints/

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "persona-stability"
+version = "0.1.0"
+description = "Reproducible persona perturbation and stability diagnostics for closed-ended survey simulation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["LLM", "survey", "persona", "robustness", "silicon sampling"]
+dependencies = []
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7"]
+openai = ["openai>=1.30"]
+anthropic = ["anthropic>=0.40"]
+all = ["matplotlib>=3.7", "openai>=1.30", "anthropic>=0.40"]
+
+[project.scripts]
+persona-stability = "persona_stability.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Draft citation metadata: confirm authorship and add repository/DOI before public release."
+title: "Persona Stability: Diagnostics for Characteristic-Based Synthetic Respondents"
+type: software
+version: 0.1.0
+authors:
+  - name: "Persona Stability contributors"
+license: MIT
